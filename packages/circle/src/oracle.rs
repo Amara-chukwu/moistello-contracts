@@ -215,6 +215,7 @@ pub fn set_fallback_oracle(
 ///
 /// The calling contract entry point must enforce administrator
 /// authorization before calling this function.
+#[allow(dead_code)]
 pub fn clear_primary_oracle(env: &Env) {
     env.storage()
         .instance()
@@ -225,6 +226,7 @@ pub fn clear_primary_oracle(env: &Env) {
 ///
 /// The calling contract entry point must enforce administrator
 /// authorization before calling this function.
+#[allow(dead_code)]
 pub fn clear_fallback_oracle(env: &Env) {
     env.storage()
         .instance()
@@ -246,6 +248,7 @@ pub fn get_fallback_oracle(env: &Env) -> Option<Address> {
 }
 
 /// Returns whether a primary oracle has been configured.
+#[allow(dead_code)]
 pub fn has_primary_oracle(env: &Env) -> bool {
     env.storage()
         .instance()
@@ -253,6 +256,7 @@ pub fn has_primary_oracle(env: &Env) -> bool {
 }
 
 /// Returns whether a fallback oracle has been configured.
+#[allow(dead_code)]
 pub fn has_fallback_oracle(env: &Env) -> bool {
     env.storage()
         .instance()
